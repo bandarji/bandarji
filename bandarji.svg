@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="600"
+     height="200"
+     viewBox="0 0 600 200">
+
+  <style>
+    text {
+      font-family: monospace;
+      font-size: 14px;
+    }
+
+    .label {
+      fill: #116329;
+    }
+
+    .description {
+      fill: #374151;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      .label {
+        fill: #00ff00;
+      }
+
+      .description {
+        fill: #00ffff;
+      }
+    }
+  </style>
+
+  <!-- Left column -->
+  <g class="label">
+    <text x="10" y="25">Linux Geek</text>
+    <text x="10" y="45">Network Whisperer</text>
+    <text x="10" y="65">Code Writer</text>
+    <text x="10" y="85">Coffee Drinker</text>
+    <text x="10" y="105">World Traveler</text>
+    <text x="10" y="125">War Criminal</text>
+    <text x="10" y="145">Monkey King</text>
+    <text x="10" y="165">Smokey Steward</text>
+    <text x="10" y="185">Hindi Student</text>
+  </g>
+
+  <!-- Right column -->
+  <g class="description">
+    <text x="190" y="25">Unix user since 1987; Linux since 1994</text>
+    <text x="190" y="45">Broken something on every layer of the OSI model</text>
+    <text x="190" y="65">Polyamorous with Go and Python; sometimes call C and Rust</text>
+    <text x="190" y="85">Start every day with C₈H₁₀N₄O₂</text>
+    <text x="190" y="105">Foreign countries visited: 27 and counting</text>
+    <text x="190" y="125">Ask me about buying a house in Hawaii</text>
+    <text x="190" y="145">Some refer to me as Bandarji, others बंदरों का बादशाह</text>
+    <text x="190" y="165">Our dog shares his house with me and my wife</text>
+    <text x="190" y="185">आप क्यों हँस रहे हैं। क्या मेरी हिंदी इतनी खराब है।</text>
+  </g>
+
+</svg>
+
